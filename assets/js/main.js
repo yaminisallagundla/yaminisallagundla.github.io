@@ -410,6 +410,14 @@
   }
   $$('[data-year]').forEach(y => { y.textContent = new Date().getFullYear(); });
 
+  /* ---------------- Back to top ---------------- */
+  $$('a[href="#top"]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    if (!drawer.hidden) toggleDrawer(false);
+    scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+    history.replaceState(null, '', location.pathname + location.search);
+  }));
+
   /* ---------------- Init ---------------- */
   const init = () => { measureRoadmap(); onScroll(); };
   if (document.fonts?.ready) document.fonts.ready.then(init);
