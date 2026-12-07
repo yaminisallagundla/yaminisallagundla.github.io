@@ -1,55 +1,504 @@
 <!DOCTYPE html>
-<html>
-  <head>
-      <meta name="viewport" content="width=device-width, initial-scale = 1.0">
-      <title>Yamini Sallagundla</title>
-      <link rel="icon" type="image/png" href="favicon.png">
-      <link rel="stylesheet" href="style.css">
-      <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.3/css/fontawesome.min.css">
-  <link rel="stylesheet" href="css/all.css">
- </head>
-  <body>
-      <section class="header">
-        <nav>
-           <a href="index.html"><img src=""></a>
-           <div class="nav-links" id="navLinks">
-            <i class="fa fa-arrow-left" onclick="hideMenu()"></i>
-               <ul>
-                  <li><a href="index.html"><b>HOME</b></a></li>
-                  <li><a href="experience.html"><b>EXPERIENCE</b></a></li>
-                  <li><a href="about.html"><b>ABOUT</b></a></li>
-                  <li><a href="contact.html"><b>CONTACT</b></a></li>
-               </ul>
-           </div>
-           <i class="fa fa-bars" onclick="showMenu()"></i>
-        </nav>
-      <div class="text-box">
-        <h1>Yamini Sallagundla</h1>
-        <p>
-          Hello! I am Yamini, a Product Manager.<br> Experienced in handling B2B products.
-        </p>
-        <a href="experience.html">
-          Explore Now
-        </a>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yamini Sallagundla · Product Manager</title>
+  <meta name="description" content="Yamini Sallagundla is a Product Manager at Accelerate People in Mumbai. NextLeap PM Fellow, Google WE Scholar '21, previously building AI-first B2B products at Blenheim Chalcot.">
+  <meta name="theme-color" content="#F7F3EC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#120F1F" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://yaminisallagundla.github.io/">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="assets/img/apple-touch-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yamini Sallagundla · Product Manager">
+  <meta property="og:description" content="Product Manager at Accelerate People. Turning fuzzy problems into products people want to use.">
+  <meta property="og:url" content="https://yaminisallagundla.github.io/">
+  <meta property="og:image" content="https://yaminisallagundla.github.io/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script>
+    // Apply saved/system theme before paint to avoid a flash.
+    (function () {
+      var t = localStorage.getItem('ys-theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Telugu font subset to only the glyphs used on the page (a few KB instead of hundreds) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@600&display=swap&text=%E0%B0%82%E0%B0%95%E0%B0%A8%E0%B0%AE%E0%B0%B0%E0%B0%B8%E0%B0%BE%E0%B1%8D" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yamini Sallagundla",
+    "jobTitle": "Product Manager",
+    "worksFor": { "@type": "Organization", "name": "Accelerate People" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Lovely Professional University" },
+      { "@type": "EducationalOrganization", "name": "NextLeap" }
+    ],
+    "url": "https://yaminisallagundla.github.io/",
+    "sameAs": ["https://www.linkedin.com/in/yaminisallagundla"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Yamini Sallagundla, back to top">
+      <img src="assets/img/logo.svg" alt="" width="36" height="36">
+      <span class="brand__name">Yamini</span>
+    </a>
+
+    <nav class="pillnav" aria-label="Primary">
+      <span class="pillnav__glider" aria-hidden="true"></span>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#playbook">Playbook</a>
+      <a href="#strengths">Strengths</a>
+      <a href="#credentials">Credentials</a>
+    </nav>
+
+    <div class="topbar__actions">
+      <button class="theme" type="button" aria-label="Toggle dark mode">
+        <svg class="theme__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="theme__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <a class="btn btn--ink btn--sm magnetic" href="#hello">Let's talk</a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" hidden>
+    <nav aria-label="Mobile">
+      <a href="#roadmap">Roadmap</a>
+      <a href="#playbook">Playbook</a>
+      <a href="#strengths">Strengths</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#hello">Let's talk</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--a"></span><span class="blob blob--b"></span><span class="blob blob--c"></span>
       </div>
 
-      </section>
+      <div class="hero__copy">
+        <p class="hello-chip" aria-label="Hello, in English and Telugu">
+          <span class="hello-chip__wave" aria-hidden="true">👋</span>
+          <span class="hello-chip__word" aria-hidden="true">
+            <span lang="en">Hello</span>
+            <span lang="te">నమస్కారం</span>
+          </span>
+          <span class="hello-chip__sep" aria-hidden="true"></span>
+          <span>I'm Yamini</span>
+        </p>
 
-  <!----------Java Script foe Toggling Menu in Mobile-------------> 
-   <script>
- 
-      var navLinks = document.getElementById("navLinks");
-      
-      function showMenu(){
-           navLinks.style.right = "0";
-      }
-      function hideMenu(){
-           navLinks.style.right = "-200px";
-      }
+        <h1 class="hero__title">
+          <span class="line"><span>I turn fuzzy</span></span>
+          <span class="line"><span>problems into</span></span>
+          <span class="line"><span><mark class="scribble">products</mark> people</span></span>
+          <span class="line"><span>want to use.</span></span>
+        </h1>
 
-   </script>
-   
-  </body>
+        <p class="hero__lede">
+          Product Manager at <strong>Accelerate People</strong>, part of the <strong>Blenheim Chalcot</strong> venture ecosystem,
+          where I've spent three and a half years growing from data science to shipping AI-first B2B products.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--accent magnetic" href="#roadmap">
+            See the journey
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+        </div>
+
+        <ul class="badges" aria-label="Highlights">
+          <li><span class="badge__k">NextLeap</span><span class="badge__v">PM Fellow</span></li>
+          <li><span class="badge__k">Google</span><span class="badge__v">WE Scholar '21</span></li>
+          <li><span class="badge__k">B.Tech</span><span class="badge__v">CSE · Data Science</span></li>
+        </ul>
+      </div>
+
+      <!-- Live product board -->
+      <div class="board" aria-label="Illustration: a product board where cards move from Discover to Define to Deliver" role="img">
+        <div class="board__head">
+          <span class="board__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="board__title">Q1 · Product board</span>
+          <span class="board__live"><i></i>live</span>
+        </div>
+        <div class="board__cols">
+          <div class="col" data-col="0"><h3><span class="tag tag--lilac"></span>Discover</h3><div class="col__list"></div></div>
+          <div class="col" data-col="1"><h3><span class="tag tag--butter"></span>Define</h3><div class="col__list"></div></div>
+          <div class="col" data-col="2"><h3><span class="tag tag--mint"></span>Deliver</h3><div class="col__list"></div></div>
+        </div>
+        <div class="board__foot">
+          <span>Shipped this session</span>
+          <b class="board__count">0</b>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT / MANIFESTO ===================== -->
+    <section class="manifesto" aria-label="About Yamini">
+      <p class="manifesto__text" data-words>
+        I'm fascinated by the full arc of a product: the first awkward user conversation, the trade-offs on a whiteboard,
+        the launch, and everything we learn after. I started in data science, so I like evidence.
+        I grew into product, so I like people more. Right now I'm deep in Marty Cagan's playbook and
+        building at Accelerate People.
+      </p>
+      <div class="manifesto__sign">
+        <img src="assets/img/logo.svg" alt="" width="44" height="44">
+        <div><b>Yamini Sallagundla</b><span>Product Manager · Mumbai, India</span></div>
+      </div>
+    </section>
+
+    <!-- ===================== ROADMAP (horizontal) ===================== -->
+    <section class="roadmap" id="roadmap" aria-labelledby="roadmap-h">
+      <div class="roadmap__sticky">
+        <header class="roadmap__head">
+          <span class="pill">Career roadmap</span>
+          <h2 id="roadmap-h">From equations <br>to <span class="hl">launches.</span></h2>
+          <p>Eight years, seven milestones. Scroll to move along the timeline.</p>
+        </header>
+
+        <div class="roadmap__track">
+          <ol class="roadmap__list">
+            <li class="ms" style="--c: var(--butter)">
+              <span class="ms__when">2018 → 2020</span>
+              <span class="ms__node" aria-hidden="true"></span>
+              <article class="ms__card">
+                <span class="ms__type">Foundation</span>
+                <h3>Higher Secondary, MPC</h3>
+                <p class="ms__org">Sri Chaitanya College of Education</p>
+                <p>Maths, Physics, Chemistry: the problem-solving foundation everything since has been built on.</p>
+              </article>
+            </li>
+            <li class="ms" style="--c: var(--lilac)">
+              <span class="ms__when">2020 → 2024</span>
+              <span class="ms__node" aria-hidden="true"></span>
+              <article class="ms__card">
+                <span class="ms__type">Education</span>
+                <h3>B.Tech, CSE (Data Science)</h3>
+                <p class="ms__org">Lovely Professional University</p>
+                <p>Computer science with a data-science major: statistics, ML and systems thinking that still shape how I frame problems.</p>
+              </article>
+            </li>
+            <li class="ms" style="--c: var(--tangerine)">
+              <span class="ms__when">Jun 2021 → Aug 2023</span>
+              <span class="ms__node" aria-hidden="true"></span>
+              <article class="ms__card">
+                <span class="ms__type">Scholarship</span>
+                <h3>Google Women Engineers Scholar '21</h3>
+                <p class="ms__org">TalentSprint</p>
+                <p>Selected for the Google-backed WE programme: a two-year deep dive into engineering fundamentals alongside my degree.</p>
+              </article>
+            </li>
+            <li class="ms" style="--c: var(--mint)">
+              <span class="ms__when">Jun 2023 → Feb 2024</span>
+              <span class="ms__node" aria-hidden="true"></span>
+              <article class="ms__card">
+                <span class="ms__type">First role</span>
+                <h3>Apprentice, Data Science</h3>
+                <p class="ms__org">Blenheim Chalcot</p>
+                <p>Joined one of the UK's largest venture builders, working with data and emerging GenAI tools on live ventures.</p>
+              </article>
+            </li>
+            <li class="ms ms--big" style="--c: var(--lilac)">
+              <span class="ms__when">Mar 2024 → Oct 2026</span>
+              <span class="ms__node" aria-hidden="true"></span>
+              <article class="ms__card">
+                <span class="ms__type">Product</span>
+                <h3>Associate, Products</h3>
+                <p class="ms__org">Blenheim Chalcot · Delfy</p>
+                <ul>
+                  <li>Owned improvements across <b>three B2B products</b> at Delfy, a Blenheim Chalcot venture.</li>
+                  <li>Prioritised features against user needs and business goals; partnered on technical design.</li>
+                  <li>Worked where product strategy meets AI: GenAI, content generation and prompt engineering.</li>
+                </ul>
+              </article>
+            </li>
+            <li class="ms" style="--c: var(--butter)">
+              <span class="ms__when">Mar 2025 → May 2025</span>
+              <span class="ms__node" aria-hidden="true"></span>
+              <article class="ms__card">
+                <span class="ms__type">Fellowship</span>
+                <h3>Product Management Fellow</h3>
+                <p class="ms__org">NextLeap</p>
+                <p>An intensive, case-driven fellowship covering discovery, metrics, prioritisation and go-to-market, done alongside a full-time PM role.</p>
+              </article>
+            </li>
+            <li class="ms ms--now" style="--c: var(--tangerine)">
+              <span class="ms__when">Nov 2026 → Now</span>
+              <span class="ms__node" aria-hidden="true"></span>
+              <article class="ms__card">
+                <span class="ms__type"><i class="pulse"></i>Current</span>
+                <h3>Product Manager</h3>
+                <p class="ms__org">Accelerate People · Blenheim Chalcot</p>
+                <p>A new name, the same ecosystem: carrying my product ownership forward and taking on more of it at Accelerate People.</p>
+              </article>
+            </li>
+          </ol>
+        </div>
+
+        <div class="roadmap__meter" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- ===================== PLAYBOOK ===================== -->
+    <section class="playbook" id="playbook" aria-labelledby="playbook-h">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="pill">Product playbook</span>
+          <h2 id="playbook-h">How I think about <span class="hl">building.</span></h2>
+          <p>Four ideas, shaped by Marty Cagan's <em>Inspired</em> and <em>Empowered</em> and tested on real teams.</p>
+        </header>
+
+        <div class="flip-grid swipe" aria-label="Product principles, swipe for more">
+          <button class="flip" type="button" style="--c: var(--lilac)" aria-pressed="false">
+            <span class="flip__inner">
+              <span class="flip__front">
+                <span class="flip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+                </span>
+                <b>Fall in love with the problem</b>
+                <span class="flip__hint">Tap to flip</span>
+              </span>
+              <span class="flip__back">
+                Solutions are cheap; understanding is expensive. I spend time with users and data until the problem is sharp enough that the solution almost picks itself.
+              </span>
+            </span>
+          </button>
+          <button class="flip" type="button" style="--c: var(--tangerine)" aria-pressed="false">
+            <span class="flip__inner">
+              <span class="flip__front">
+                <span class="flip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/></svg>
+                </span>
+                <b>Outcomes over output</b>
+                <span class="flip__hint">Tap to flip</span>
+              </span>
+              <span class="flip__back">
+                A shipped feature isn't a win; a changed behaviour is. Every roadmap item should trace back to a metric someone actually cares about.
+              </span>
+            </span>
+          </button>
+          <button class="flip" type="button" style="--c: var(--mint)" aria-pressed="false">
+            <span class="flip__inner">
+              <span class="flip__front">
+                <span class="flip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/></svg>
+                </span>
+                <b>Discover before you deliver</b>
+                <span class="flip__hint">Tap to flip</span>
+              </span>
+              <span class="flip__back">
+                Test value, usability, feasibility and viability early with prototypes and conversations, so engineering time goes into ideas that have already earned it.
+              </span>
+            </span>
+          </button>
+          <button class="flip" type="button" style="--c: var(--butter)" aria-pressed="false">
+            <span class="flip__inner">
+              <span class="flip__front">
+                <span class="flip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 20c0-3 2.2-5 5-5s5 2 5 5M11 20c0-3 2.2-5 5-5s5 2 5 5"/></svg>
+                </span>
+                <b>Empower the team</b>
+                <span class="flip__hint">Tap to flip</span>
+              </span>
+              <span class="flip__back">
+                Give engineers and designers problems, not tickets. The best ideas come from the people closest to the technology and the customer.
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STRENGTHS (bento) ===================== -->
+    <section class="strengths" id="strengths" aria-labelledby="strengths-h">
+      <div class="wrap">
+        <header class="sec-head sec-head--split">
+          <div>
+            <span class="pill">Strengths</span>
+            <h2 id="strengths-h">What I bring<br>to a <span class="hl">team.</span></h2>
+          </div>
+          <p>A product manager with an engineer's degree, a data scientist's habits and a storyteller's deck.</p>
+        </header>
+
+        <div class="bento">
+          <article class="tile tile--hero tilt">
+            <span class="tile__kicker">01 · Core</span>
+            <h3>Product management, end to end</h3>
+            <p>Discovery, prioritisation, roadmaps, specs, launch and iteration, across three B2B products at once.</p>
+            <div class="loop" aria-hidden="true">
+              <span>Discover</span><span>Define</span><span>Design</span><span>Deliver</span><span>Learn</span>
+            </div>
+          </article>
+
+          <div class="bento__rest swipe" aria-label="Strengths, swipe for more">
+          <article class="tile tile--data tilt">
+            <span class="tile__kicker">02 · Roots</span>
+            <h3>Data-literate decisions</h3>
+            <p>Trained in data science first, so my opinions come with evidence.</p>
+            <div class="bars" aria-hidden="true"><i style="--h:38%"></i><i style="--h:62%"></i><i style="--h:48%"></i><i style="--h:80%"></i><i style="--h:70%"></i><i style="--h:95%"></i></div>
+          </article>
+
+          <article class="tile tile--ai tilt">
+            <span class="tile__kicker">03 · Frontier</span>
+            <h3>GenAI &amp; prompt engineering</h3>
+            <p>Hands-on with AI-first products, content generation and prompting.</p>
+            <div class="prompt" aria-hidden="true"><span class="prompt__caret">›</span><span class="prompt__text" data-type></span></div>
+          </article>
+
+          <article class="tile tile--ship tilt">
+            <span class="tile__kicker">04 · Execution</span>
+            <h3>Project implementation</h3>
+            <p>Google-certified in project management: scope, plan, risk, deliver.</p>
+            <div class="ticks" aria-hidden="true">
+              <span>Initiate</span><span>Plan</span><span>Execute</span><span>Close</span>
+            </div>
+          </article>
+
+          <article class="tile tile--story tilt">
+            <span class="tile__kicker">05 · Influence</span>
+            <h3>Stories that win decisions</h3>
+            <p>Sharp narratives and sharper decks that align stakeholders fast.</p>
+            <div class="slides" aria-hidden="true"><i></i><i></i><i></i></div>
+          </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KIND WORDS ===================== -->
+    <section class="quote" aria-label="Recommendation">
+      <div class="wrap">
+        <figure>
+          <svg class="quote__mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 13-20l2 4c-5 3-7 6-7 10h6v10H8zm18 0c0-9 4-16 13-20l2 4c-5 3-7 6-7 10h6v10H26z"/></svg>
+          <blockquote>
+            <p>Yamini has <span class="hl">effective interpersonal skills</span>, leadership skills, and a good command of presentation. Her positive attitude towards every assignment was <span class="hl">inspiring and impressive.</span></p>
+          </blockquote>
+          <figcaption><b>Ms. Rachel Lyall</b><span>Recommendation</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== CREDENTIALS ===================== -->
+    <section class="credentials" id="credentials" aria-labelledby="cred-h">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="pill">Credentials</span>
+          <h2 id="cred-h">Always <span class="hl">learning.</span></h2>
+        </header>
+
+        <div class="cred-grid">
+          <div class="cred-col">
+            <h3 class="cred-col__title">Certifications</h3>
+            <ul class="cred-list">
+              <li class="cred"><span class="cred__badge" style="--c: var(--lilac)">PM</span><div><b>Product Management</b><span>Certification</span></div></li>
+              <li class="cred"><span class="cred__badge" style="--c: var(--tangerine)">G</span><div><b>Google Project Management</b><span>Professional certificate</span></div></li>
+              <li class="cred"><span class="cred__badge" style="--c: var(--mint)">01</span><div><b>Foundations of Project Management</b><span>Google PM track</span></div></li>
+              <li class="cred"><span class="cred__badge" style="--c: var(--butter)">02</span><div><b>Project Initiation: Starting a Successful Project</b><span>Google PM track</span></div></li>
+              <li class="cred"><span class="cred__badge" style="--c: var(--lilac)">03</span><div><b>Capstone: Applying Project Management in the Real World</b><span>Google PM track</span></div></li>
+            </ul>
+          </div>
+
+          <div class="cred-col">
+            <h3 class="cred-col__title">Programmes &amp; milestones</h3>
+            <div class="trophy-stack">
+              <article class="trophy" style="--c: var(--butter)">
+                <span class="trophy__year">2025</span>
+                <b>NextLeap PM Fellowship</b>
+                <span>Product Management Fellow</span>
+              </article>
+              <article class="trophy" style="--c: var(--lilac)">
+                <span class="trophy__year">2024</span>
+                <b>B.Tech graduate</b>
+                <span>CSE (Data Science), Lovely Professional University</span>
+              </article>
+              <article class="trophy" style="--c: var(--mint)">
+                <span class="trophy__year">2023</span>
+                <b>Data Science Apprenticeship</b>
+                <span>Blenheim Chalcot</span>
+              </article>
+              <article class="trophy" style="--c: var(--tangerine)">
+                <span class="trophy__year">2021</span>
+                <b>Google WE Scholar</b>
+                <span>Women Engineers programme, TalentSprint</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="hello" id="hello" aria-labelledby="hello-h">
+      <div class="hello__card">
+        <div class="hello__orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+        <span class="pill pill--light">Open to conversations</span>
+        <h2 id="hello-h">Have a problem worth<br>solving? <span class="hl hl--light">Let's talk.</span></h2>
+        <p>Product chats, mentoring, collaborations, or just a good book recommendation. My inbox is open.</p>
+
+        <div class="hello__actions">
+          <div class="mailbtn magnetic">
+            <a class="mailbtn__main" href="mailto:sallagundlayamini@gmail.com">
+              <svg class="mailbtn__mail" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+              <span class="mailbtn__label">sallagundlayamini@gmail.com</span>
+            </a>
+            <button class="mailbtn__icon" type="button" data-email="sallagundlayamini@gmail.com" aria-label="Copy email address">
+              <svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              <svg class="i-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>
+            </button>
+          </div>
+          <a class="btn btn--light magnetic" href="https://www.linkedin.com/in/yaminisallagundla" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.95h-4v-5.27c0-1.26-.02-2.88-1.75-2.88-1.76 0-2.03 1.37-2.03 2.79v5.36h-4z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+
+        <div class="hello__meta">
+          <span class="city"><i class="pulse"></i>
+            <span class="city__word" aria-live="off">
+              <span data-tz="Asia/Kolkata" data-abbr="IST">Mumbai, India</span>
+              <span data-tz="Europe/London">London, UK</span>
+              <span data-tz="Asia/Kolkata" data-abbr="IST">Bengaluru, India</span>
+            </span>
+          </span>
+          <span>Local time <b class="clock">--:--</b> <span class="tz">IST</span></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <img src="assets/img/logo.svg" alt="" width="28" height="28">
+      <span>© <span data-year>2026</span> Yamini Sallagundla</span>
+    </div>
+    <a class="footer__top" href="#top">Back to top ↑</a>
+    <p class="footer__credit">Designed &amp; built by <a href="https://aashishparuvada.co.uk" target="_blank" rel="noopener">Aashish Paruvada</a></p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/main.js" defer></script>
+</body>
 </html>

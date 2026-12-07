@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yamini Sallagundla logo">
+  <rect width="64" height="64" rx="20" fill="#17132B"/>
+  <path d="M17 15 L32 33 L32 49" fill="none" stroke="#F7F3EC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 33 L44 19" fill="none" stroke="#FF5F2E" stroke-width="7" stroke-linecap="round"/>
+  <path d="M37 15.5 L47.5 15.5 L47.5 26" fill="none" stroke="#FF5F2E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
